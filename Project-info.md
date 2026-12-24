@@ -21,7 +21,7 @@ branch office contains 2 departments
 
 it branch : 5 devices
 
-sales : 30 devices
+sales : 20 devices
 
 # Simulation Note
 
