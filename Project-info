@@ -1,4 +1,4 @@
-#project description
+# project description
 
 the project simulates a company with two branches: HQ and Branch Office
 
@@ -23,7 +23,7 @@ it branch : 5 devices
 
 sales : 30 devices
 
-#Simulation Note
+# Simulation Note
 
 for simplicity i used only 2 PCs per department and 2 servers for servers department 
 to demonstrate the network design, VLANs, communication, and routing without creating a large topology
@@ -42,9 +42,9 @@ use VLSM to efficiently allocate IP
 
 the project start with the network 192.168.0.0/23
 
-#Challenges Faced
+# Challenges Faced
 
-#challenge 1:VLAN Configuration
+# challenge 1:VLAN Configuration
 
 After dividing the network into VLANs I needed to divide router interface into subinterfaces according to thw number of VLANs
 
@@ -52,7 +52,7 @@ Each sub-interface had its own IP to allow communication between different netwo
 
 another challenge was configuring a separate DHCP Pool for each VLAN
 
-#challenge2: VLSM Subnetting
+# challenge2: VLSM Subnetting
 
 initially i allocated the subnets randomly
 
@@ -62,7 +62,7 @@ starting with largest network and ending with smallest that help to reduce ip ad
 
 because each subnet block must start at a valid network address based on its block size
 
-#challenge 3 :connecting different networks
+# challenge 3 :connecting different networks
 
 one of the challenges was connecting the different networks through routers
 
@@ -77,7 +77,7 @@ the next hop ip address of the router connected to that network
 
 The same routing information had to be configured in the opposite direction to ensure return connectivity
 
-#Lessons Learned
+# Lessons Learned
 
 Always allocate VLSM subnets in descending order
 starting with the largest network to minimize IP address wastage
