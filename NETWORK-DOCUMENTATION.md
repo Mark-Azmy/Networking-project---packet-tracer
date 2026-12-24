@@ -31,7 +31,7 @@ All six VLANs were successfully created and showed an active status.
 
 Each department was assigned to its own VLAN, providing logical network segmentation at the switch level.
 
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20005524.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/HQ%20VLANs.png)
 
 ### Trunk Configuration
 
@@ -52,7 +52,7 @@ show interfaces trunk
 ```
 
 The output confirmed that the trunk was operational and all required VLANs were active and forwarding.
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20005653.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/HQ%20router%20interfaces%20ips.png)
 
 
 ### Inter-VLAN Routing (Router-on-a-Stick)
@@ -84,7 +84,7 @@ show ip interface brief
 
 All six subinterfaces showed an `up/up` status, confirming that their interfaces and line protocols were operational.
 
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20005859.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/HQ%20router%20interfaces%20ips.png)
 
 ## DHCP Configuration
 
@@ -115,7 +115,7 @@ The DHCP configuration was verified by checking the assigned IP addresses and ne
 
 The purpose was to ensure that devices receive the correct IP address, subnet mask, default gateway, and DNS server according to their assigned network.
 
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20010130.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/dhcp%20server%20configurations.png)
 
 ### DHCP Verification
 
@@ -136,7 +136,7 @@ The client was configured to obtain its network settings automatically using DHC
 
 The client successfully obtained its network configuration from the DHCP server, confirming that the HR DHCP pool was working correctly.
 
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20010411.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/dhcp%20proof.png)
 
 ## DNS & HTTP Configuration and Verification
 
@@ -167,7 +167,7 @@ The following URL was entered:
 The webpage was successfully loaded and displayed the message "HELLO".
 
 This confirmed successful DNS resolution, HTTP connectivity, and communication between the HR VLAN and the Servers VLAN.
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20010559.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/DNS%20proof.png)
 
 
 ## Branch-to-HQ Connectivity Testing
@@ -196,7 +196,7 @@ The purpose of this test was to verify network connectivity between the IT depar
 
 The test confirmed successful communication between the Branch Office and the Head Office, demonstrating that routing between the two networks was functioning correctly.
 
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20010919.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/from%20IT%20branch%20to%20IT.png)
 
 ### HQ-to-Branch Connectivity Test
 
@@ -221,7 +221,7 @@ A reverse connectivity test was performed from the IT department at the Head Off
 
 The successful reverse ping test confirmed bidirectional connectivity between the Head Office and the Branch Office.
 
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Screenshot%202026-12-25%20011035.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/from%20IT%20to%20IT-branch.png)
 
 
 
