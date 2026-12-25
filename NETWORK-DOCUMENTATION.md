@@ -115,7 +115,7 @@ The DHCP configuration was verified by checking the assigned IP addresses and ne
 
 The purpose was to ensure that devices receive the correct IP address, subnet mask, default gateway, and DNS server according to their assigned network.
 
-![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/dhcp%20server%20configurations.png)
+![image alt](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/dhcp%20server%20config.png)
 
 ### DHCP Verification
 
