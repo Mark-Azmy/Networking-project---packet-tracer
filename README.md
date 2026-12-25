@@ -32,7 +32,7 @@ The network is designed using VLANs, VLSM, Inter-VLAN Routing, and Static Routin
 |[Project info](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/Project-info.md)|Project details, challenges, and lessons learned|
 | [Project Documentation](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/NETWORK-DOCUMENTATION.md) | Documentation |
 | [Network Topology](network-topology.png) | Network design diagram |
-| [Packet Tracer Project](enterprise-network.pkt) | Original Packet Tracer project file |
+| [Packet Tracer Project](https://github.com/Mark-Azmy/Networking-project---packet-tracer/blob/main/project.pkt) | Original Packet Tracer project file |
 
 ## Project Objectives
 
